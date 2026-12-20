@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a quote for used auto parts for your vehicle at Used Parts Car.">
+  <link rel="canonical" href="https://usedpartscar.com/">
+  <meta name="theme-color" content="#15171a">
+  <title>Used Parts Car | Request a Quote</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body id="home">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="#home" class="brand" aria-label="Used Parts Car home"><span class="mark" aria-hidden="true">⚙</span><span>Used Parts <em>Car</em></span></a>
+      <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#parts">Parts</a><a href="#contact">Contact</a><a class="nav-quote" href="#quote">Get a quote ↗</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <h1 id="headline">Used auto parts<br><em>for your vehicle.</em></h1>
+          <p>Tell us what part you need and what you drive. We’ll check availability and get back to you.</p>
+          <a class="outline" href="#parts">See part categories <span aria-hidden="true">↓</span></a>
+        </div>
+        <div id="quote" class="quote">
+          <h2>Request a quote</h2>
+          <p>Share your vehicle details to request pricing and availability.</p>
+          <form id="quote-form" method="post">
+            <label>Full name <span>*</span><input name="name" autocomplete="name" required maxlength="100" placeholder="Your name"></label>
+            <label>Email address <span>*</span><input name="email" type="email" autocomplete="email" required maxlength="150" placeholder="you@example.com"></label>
+            <label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="35" placeholder="Optional"></label>
+            <label>Vehicle make <span>*</span><input name="make" required maxlength="50" placeholder="e.g. Toyota"></label>
+            <label>Vehicle model <span>*</span><input name="model" required maxlength="50" placeholder="e.g. Corolla"></label>
+            <label>Vehicle year <span>*</span><input name="year" id="year" required type="number" inputmode="numeric" min="1900" step="1" placeholder="e.g. 2020"></label>
+            <div class="wide">
+              <label for="vin">VIN (Vehicle Identification Number)</label>
+              <input id="vin" name="vin" type="text" pattern="[A-HJ-NPR-Za-hj-npr-z0-9]{17}" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="17 characters, if available" aria-describedby="vin-help">
+              <p id="vin-help" class="field-help">Look on the driver’s side dashboard or your vehicle registration. VINs use digits and letters other than I, O and Q.</p>
+            </div>
+            <label class="wide">Part needed <span>*</span><input id="part-needed" name="part" required maxlength="150" placeholder="e.g. Front bumper"></label>
+            <label class="wide">Message<textarea name="message" maxlength="2000" rows="2" placeholder="Optional details, such as trim or part number"></textarea></label>
+            <input name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="primary wide" type="submit" disabled>Submit quote request <span aria-hidden="true">→</span></button>
+            <p class="status wide">We’ll use your contact details to respond to this request.</p>
+            <p id="form-status" class="status wide" role="status"></p>
+          </form>
+          <noscript><p>Enable JavaScript to use the quote form.</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section id="parts" class="wrap catalog" aria-labelledby="parts-title">
+      <div class="section-head">
+        <h2 id="parts-title">What are you looking for?</h2>
+      </div>
+      <div class="cards">
+        <article>
+          <img src="./assets/engines.webp" alt="" width="480" height="480">
+          <div>
+            <h3>Engines &amp; mechanical parts</h3>
+            <p>Engines, assemblies and related components.</p>
+            <button type="button" data-part="Engines &amp; mechanical parts">Get a quote <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article>
+          <img src="./assets/transmissions.webp" alt="" width="480" height="480">
+          <div>
+            <h3>Transmissions</h3>
+            <p>Automatic and manual transmission assemblies.</p>
+            <button type="button" data-part="Transmissions">Get a quote <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article><img src="./assets/batteries.webp" alt="" width="420" height="420"><div><h3>Car batteries</h3><p>Replacement batteries for your vehicle.</p><button type="button" data-part="Car batteries">Get a quote <span aria-hidden="true">↗</span></button></div></article>
+        <article><img src="./assets/headlights.webp" alt="" width="420" height="420"><div><h3>Headlights</h3><p>Headlight assemblies and lighting parts.</p><button type="button" data-part="Headlights">Get a quote <span aria-hidden="true">↗</span></button></div></article>
+        <article>
+          <img src="./assets/body-parts.webp" alt="" width="480" height="480">
+          <div>
+            <h3>Body parts</h3>
+            <p>Hoods, bumpers, grilles and exterior panels.</p>
+            <button type="button" data-part="Body parts">Get a quote <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article><img src="./assets/tires.webp" alt="" width="420" height="420"><div><h3>Tires</h3><p>Find options for your tire size and season.</p><button type="button" data-part="Tires">Get a quote <span aria-hidden="true">↗</span></button></div></article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap footer-inner">
+      <a href="#home" class="brand"><span class="mark" aria-hidden="true">⚙</span><span>Used Parts <em>Car</em></span></a>
+      <div><h2>Contact</h2><a id="contact-link" href="#quote">Use the quote form</a></div>
+      <div>
+        <p><small>© 2026 Used Parts Car. All rights reserved.</small></p>
+        <p><small>Website by <a href="https://dwoit.ca">DWOIT.ca</a></small></p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
